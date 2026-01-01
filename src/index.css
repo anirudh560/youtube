@@ -1,0 +1,53 @@
+.avbar{
+  padding: 10px;
+  background-color: rgb(218, 231, 244);
+}
+  
+.butto
+{
+  border-radius: 10px;
+  background-color: rgb(255, 255, 255);
+  border-color: rgb(255, 255, 255);
+}
+.gra{
+  padding-left: 30px;
+}
+.main{
+  display: flex;
+  justify-content:left;
+}
+.imag{
+  height: 60px;
+  width:60px;
+  margin-left: 250px;
+
+}
+.imag1{
+  height: 60px;
+  width:60px;
+  margin-left: 6px;
+
+}
+.con{
+  background-color: aquamarine;
+}
+.inside
+{
+  background-color: rgb(190, 209, 225);
+}
+.img2{
+    height: 200px;
+  width:200px;
+  text-align: center;
+  margin-left: 100px;
+
+}
+.cd{
+    display: flex;
+  justify-content:center;
+}
+.cq{
+  background-color: rgb(26, 89, 144);
+  padding: 30px;
+}
+
